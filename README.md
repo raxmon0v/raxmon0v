@@ -34,12 +34,6 @@ Cybersecurity student focused on **practical analysis, port scanning, and penetr
 
 ---
 
-### Connect
-
-* **GitHub:** [github.com/raxmon0v](https://github.com/raxmon0v)
-
----
-
 ### Languages
 
 * **Uzbek** — Native
