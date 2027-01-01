@@ -28,6 +28,7 @@ Cybersecurity student focused on **practical analysis, port scanning, and penetr
 
 ### Certifications & Training
 
+* **Getting started with Cybersecurity** — IBM Skillsbuild (Jan 2027)
 * **Introduction to Cybersecurity** — Cisco Networking Academy (Dec 2026)
 * **Linux from scratch** — RetterCorp Academy (2026)
 * **telc Deutsch B2** — telc Deutsch B2 (2026)
